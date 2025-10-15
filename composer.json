@@ -6,7 +6,7 @@
 		"start": "php -S localhost:8000"
 	},
 	"require": {
-		"phpmailer/phpmailer": "^6.9.2"
+		"phpmailer/phpmailer": "^7.0.0"
 	},
 	"license": "MIT",
 	"minimum-stability": "stable"
